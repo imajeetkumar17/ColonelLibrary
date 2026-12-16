@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seat Registration | Colonel's Library &amp; Study Circle</title>
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#1e40af">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="registration.css">
+</head>
+<body>
+
+    <header class="reg-header">
+        <div class="reg-header-bar">
+            <a href="index.html" class="brand-link">
+                <i class="fa-solid fa-book-open-reader"></i>
+                <span>Colonel's <strong>Library</strong></span>
+            </a>
+            <a href="index.html" class="back-btn">
+                <i class="fa-solid fa-arrow-left"></i> Home
+            </a>
+        </div>
+    </header>
+
+    <main class="reg-container">
+        <section class="reg-hero">
+            <span class="pill"><i class="fa-solid fa-file-pen"></i> Online Seat Admission</span>
+            <h1>Colonel's Library &amp; Study Circle</h1>
+            <p>Complete your student registration form. Maximum upload limit is <strong>20 MB</strong> per file. Last name and vehicle details are optional.</p>
+        </section>
+
+        <form id="libraryRegistrationForm" class="reg-card" enctype="multipart/form-data">
+
+            <!-- 1. Photo & Government ID -->
+            <div class="block">
+                <h2 class="block-title"><i class="fa-solid fa-id-card"></i> Photo &amp; Government ID *</h2>
+                <div class="upload-layout">
+                    <div class="avatar-card">
+                        <img id="profilePreview"
+                             src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27140%27%20height%3D%27140%27%20viewBox%3D%270%200%20140%20140%27%3E%3Crect%20width%3D%27140%27%20height%3D%27140%27%20fill%3D%27%23e6f2ee%27%2F%3E%3Ctext%20x%3D%2750%25%27%20y%3D%2752%25%27%20dominant-baseline%3D%27middle%27%20text-anchor%3D%27middle%27%20fill%3D%27%232f6f5e%27%20font-family%3D%27sans-serif%27%20font-size%3D%2716%27%20font-weight%3D%27600%27%3EPhoto%3C%2Ftext%3E%3C%2Fsvg%3E"
+                             alt="Student profile preview">
+                        <label for="profilePhoto" class="btn-upload">
+                            <i class="fa-solid fa-camera"></i> Choose Photo *
+                        </label>
+                        <input type="file" id="profilePhoto" name="profilePhoto" accept=".jpg,.jpeg,.png" required>
+                        <span class="hint">JPG, JPEG, PNG (Max 20 MB)</span>
+                    </div>
+
+                    <div class="fields-stack">
+                        <div class="field">
+                            <label for="govIdType">Government ID Type *</label>
+                            <select id="govIdType" name="govIdType" required>
+                                <option value="">Select ID proof</option>
+                                <option value="Aadhaar Card">Aadhaar Card</option>
+                                <option value="Voter ID Card">Voter ID Card</option>
+                                <option value="Driving Licence">Driving Licence</option>
+                                <option value="PAN Card">PAN Card</option>
+                            </select>
+                        </div>
+
+                        <div class="field">
+                            <label for="govIdFile">Upload ID Document (JPG, JPEG, PNG, PDF) *</label>
+                            <input type="file" id="govIdFile" name="govIdFile" accept=".jpg,.jpeg,.png,.pdf" required>
+                            <span class="hint">Allowed formats: JPG, JPEG, PNG, PDF (Max 20 MB)</span>
+                        </div>
+                    </div>
+                </div>
+                <p id="fileSizeError" class="error-msg" role="alert"></p>
+            </div>
+
+            <!-- 2. Student Information -->
+            <div class="block">
+                <h2 class="block-title"><i class="fa-solid fa-user"></i> Student Details</h2>
+
+                <div class="grid-2">
+                    <div class="field">
+                        <label for="firstName">First Name *</label>
+                        <input type="text" id="firstName" name="firstName" placeholder="First name" required>
+                    </div>
+                    <div class="field">
+                        <label for="lastName">Last Name <span class="optional">(Optional)</span></label>
+                        <input type="text" id="lastName" name="lastName" placeholder="Last name (optional)">
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="field">
+                        <label for="guardianRelation">Father / Mother / Husband / Guardian *</label>
+                        <select id="guardianRelation" name="guardianRelation" required>
+                            <option value="">Select relation</option>
+                            <option value="Father">Father</option>
+                            <option value="Mother">Mother</option>
+                            <option value="Husband">Husband</option>
+                            <option value="Guardian">Guardian</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="guardianName">Guardian / Parent Name *</label>
+                        <input type="text" id="guardianName" name="guardianName" placeholder="Enter full name" required>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="field">
+                        <label for="dob">Date of Birth *</label>
+                        <input type="date" id="dob" name="dob" required>
+                    </div>
+                    <div class="field">
+                        <label for="gender">Gender *</label>
+                        <select id="gender" name="gender" required>
+                            <option value="">Select gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="field">
+                        <label for="mobileNumber">Mobile Number *</label>
+                        <input type="tel" id="mobileNumber" name="mobileNumber" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+                    </div>
+                    <div class="field">
+                        <label for="emailAddress">Email Address *</label>
+                        <input type="email" id="emailAddress" name="emailAddress" placeholder="name@example.com" required>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Vehicle Details (Optional) -->
+            <div class="block">
+                <h2 class="block-title"><i class="fa-solid fa-car-side"></i> Vehicle Details <span class="optional">(Optional)</span></h2>
+                <div class="grid-2">
+                    <div class="field">
+                        <label for="vehicleType">Vehicle Type <span class="optional">(Optional)</span></label>
+                        <select id="vehicleType" name="vehicleType">
+                            <option value="">No vehicle</option>
+                            <option value="Car">Car</option>
+                            <option value="Bike">Bike</option>
+                            <option value="Scooty">Scooty</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="vehicleNumber">Vehicle Number <span class="optional">(Optional)</span></label>
+                        <input type="text" id="vehicleNumber" name="vehicleNumber" placeholder="e.g., UP 14 AB 1234">
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Address Details -->
+            <div class="block">
+                <h2 class="block-title"><i class="fa-solid fa-map-location-dot"></i> Address Details *</h2>
+
+                <h3 class="sub-title">Present Address *</h3>
+                <div class="grid-3">
+                    <div class="field">
+                        <label for="presHouse">House / Flat No. *</label>
+                        <input type="text" id="presHouse" name="presHouse" placeholder="House / Flat" required>
+                    </div>
+                    <div class="field">
+                        <label for="presStreet">Street / Locality *</label>
+                        <input type="text" id="presStreet" name="presStreet" placeholder="Street / Area" required>
+                    </div>
+                    <div class="field">
+                        <label for="presLandmark">Landmark *</label>
+                        <input type="text" id="presLandmark" name="presLandmark" placeholder="Nearby landmark" required>
+                    </div>
+                </div>
+                <div class="grid-3">
+                    <div class="field">
+                        <label for="presState">State / UT *</label>
+                        <select id="presState" name="presState" required>
+                            <option value="">Select State / UT</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="presDistrict">District *</label>
+                        <select id="presDistrict" name="presDistrict" required disabled>
+                            <option value="">Select State first</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="presCity">City / Town / Village *</label>
+                        <input type="text" id="presCity" name="presCity" list="presCityList" placeholder="Select or enter City/Town/Village" required disabled>
+                        <datalist id="presCityList"></datalist>
+                    </div>
+                </div>
+                <div class="grid-2">
+                    <div class="field">
+                        <label for="presPin">PIN Code *</label>
+                        <input type="text" id="presPin" name="presPin" pattern="[0-9]{6}" placeholder="6-digit PIN" required>
+                    </div>
+                </div>
+
+                <div class="same-box">
+                    <label class="check-row">
+                        <input type="checkbox" id="sameAddressCheck" name="sameAddressCheck">
+                        <span>Permanent Address is Same as Present Address</span>
+                    </label>
+                </div>
+
+                <h3 class="sub-title">Permanent Address *</h3>
+                <div class="grid-3">
+                    <div class="field">
+                        <label for="permHouse">House / Flat No. *</label>
+                        <input type="text" id="permHouse" name="permHouse" placeholder="House / Flat" required>
+                    </div>
+                    <div class="field">
+                        <label for="permStreet">Street / Locality *</label>
+                        <input type="text" id="permStreet" name="permStreet" placeholder="Street / Area" required>
+                    </div>
+                    <div class="field">
+                        <label for="permLandmark">Landmark *</label>
+                        <input type="text" id="permLandmark" name="permLandmark" placeholder="Nearby landmark" required>
+                    </div>
+                </div>
+                <div class="grid-3">
+                    <div class="field">
+                        <label for="permState">State / UT *</label>
+                        <select id="permState" name="permState" required>
+                            <option value="">Select State / UT</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="permDistrict">District *</label>
+                        <select id="permDistrict" name="permDistrict" required disabled>
+                            <option value="">Select State first</option>
+                        </select>
+                    </div>
+                    <div class="field">
+                        <label for="permCity">City / Town / Village *</label>
+                        <input type="text" id="permCity" name="permCity" list="permCityList" placeholder="Select or enter City/Town/Village" required disabled>
+                        <datalist id="permCityList"></datalist>
+                    </div>
+                </div>
+                <div class="grid-2">
+                    <div class="field">
+                        <label for="permPin">PIN Code *</label>
+                        <input type="text" id="permPin" name="permPin" pattern="[0-9]{6}" placeholder="6-digit PIN" required>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Qualification & Purpose -->
+            <div class="block">
+                <h2 class="block-title"><i class="fa-solid fa-graduation-cap"></i> Qualification &amp; Joining Purpose *</h2>
+                <div class="field">
+                    <label for="qualification">What is your Qualification? *</label>
+                    <input type="text" id="qualification" name="qualification" placeholder="e.g., B.A., B.Sc., B.Tech, B.Com, Class 12th" required>
+                </div>
+                <div class="field">
+                    <label for="studyPurpose">Why are you joining the library? (Exam preparation, self-study, interview preparation, etc.) *</label>
+                    <textarea id="studyPurpose" name="studyPurpose" rows="3" placeholder="Write which exam you are preparing for or why you are joining for study / interview preparation" required></textarea>
+                </div>
+            </div>
+
+            <!-- 6. Shift Plan & Customizable From - To -->
+            <div class="block">
+                <h2 class="block-title"><i class="fa-solid fa-clock"></i> Plan Selection *</h2>
+                <div class="field">
+                    <label for="planSelect">Choose Study Shift / Plan *</label>
+                    <select id="planSelect" name="planSelect" required>
+                        <option value="">Select a shift plan</option>
+                        <option value="7:00 AM - 11:00 AM (4 Hours)">Morning: 7:00 AM – 11:00 AM (4 Hours)</option>
+                        <option value="7:00 AM - 3:00 PM (8 Hours)">Morning/Day: 7:00 AM – 3:00 PM (8 Hours)</option>
+                        <option value="7:00 AM - 7:00 PM (12 Hours)">Day: 7:00 AM – 7:00 PM (12 Hours)</option>
+                        <option value="11:00 AM - 11:00 PM (12 Hours)">Afternoon/Evening: 11:00 AM – 11:00 PM (12 Hours)</option>
+                        <option value="3:00 PM - 11:00 PM (8 Hours)">Evening: 3:00 PM – 11:00 PM (8 Hours)</option>
+                        <option value="7:00 PM - 11:00 PM (4 Hours)">Evening: 7:00 PM – 11:00 PM (4 Hours)</option>
+                        <option value="5:00 PM - 10:00 PM (Student Special - 5 Hours)">Student Special: 5:00 PM – 10:00 PM (5 Hours)</option>
+                        <option value="7:00 AM - 11:00 PM (Full Day - 16 Hours)">Full Day: 7:00 AM – 11:00 PM (16 Hours)</option>
+                        <option value="Customizable Plan">Customizable Plan (Choose Hours &amp; From – To Between 7:00 AM – 11:00 PM)</option>
+                    </select>
+                </div>
+
+                <div id="customPlanBox" class="custom-panel" hidden>
+                    <div class="grid-3">
+                        <div class="field">
+                            <label for="customHours">Select Hours *</label>
+                            <select id="customHours" name="customHours">
+                                <option value="">Select hours</option>
+                                <option value="4">4 Hours</option>
+                                <option value="5">5 Hours</option>
+                                <option value="8">8 Hours</option>
+                                <option value="12">12 Hours</option>
+                            </select>
+                        </div>
+                        <div class="field">
+                            <label for="customFromTime">From Time (7:00 AM – 11:00 PM) *</label>
+                            <input type="time" id="customFromTime" name="customFromTime" min="07:00" max="23:00">
+                        </div>
+                        <div class="field">
+                            <label for="customToTime">To Time (Exact Hours) *</label>
+                            <input type="time" id="customToTime" name="customToTime" min="07:00" max="23:00">
+                        </div>
+                    </div>
+                    <div id="customSlotSummary" class="slot-info">
+                        Select total hours (<strong>4, 5, 8, or 12</strong>) and choose <strong>From</strong> and <strong>To</strong> time within <strong>7:00 AM – 11:00 PM</strong>.
+                    </div>
+                    <p id="customPlanError" class="error-msg" role="alert"></p>
+                </div>
+            </div>
+
+            <!-- 7. Agreement, Preview, Print Form, WhatsApp Enquiry, Edit, Clear All & Submit -->
+            <div class="block">
+                <h2 class="block-title"><i class="fa-solid fa-shield-check"></i> Rules Agreement &amp; Submission</h2>
+
+                <label class="check-row agreement-card">
+                    <input type="checkbox" id="agreementCheck" name="agreementCheck" required>
+                    <span>I agree to all rules of Colonel's Library &amp; Study Circle: keep mobile/devices on silent, no phone calls or talking inside, no food or snacks inside, no shorts, sit only in my allotted row, and carry all personal belongings when leaving. *</span>
+                </label>
+
+                <div class="actions-bar">
+                    <button type="button" id="previewBtn" class="btn-sec" disabled>
+                        <i class="fa-solid fa-eye"></i> Preview
+                    </button>
+                    <button type="button" id="downloadBtn" class="btn-pdf" disabled>
+                        <i class="fa-solid fa-print"></i> Print Form
+                    </button>
+                    <button type="button" id="whatsappEnquiryBtn" class="btn-wa">
+                        <i class="fa-brands fa-whatsapp"></i> WhatsApp Enquiry
+                    </button>
+                    <button type="button" id="editBtn" class="btn-sec">
+                        <i class="fa-solid fa-pen"></i> Edit
+                    </button>
+                    <button type="button" id="clearAllBtn" class="btn-danger">
+                        <i class="fa-solid fa-rotate-left"></i> Clear All
+                    </button>
+                </div>
+                <p id="actionHint" class="hint">Check the rules agreement box to enable Preview and Print Form before submitting.</p>
+
+                <div id="previewPanel" class="preview-box" hidden>
+                    <div class="preview-top">
+                        <h3><i class="fa-solid fa-file-lines"></i> Registration Preview</h3>
+                        <div class="preview-btns">
+                            <button type="button" id="downloadFromPreviewBtn" class="btn-pdf btn-sm">
+                                <i class="fa-solid fa-print"></i> Print Form
+                            </button>
+                            <button type="button" id="editFromPreviewBtn" class="btn-sec btn-sm">
+                                <i class="fa-solid fa-pen"></i> Edit
+                            </button>
+                        </div>
+                    </div>
+                    <div id="previewContent"></div>
+                </div>
+
+                <div class="submit-wrap">
+                    <button type="submit" id="submitFormBtn" class="btn-primary">
+                        <i class="fa-solid fa-check-circle"></i> Submit Form
+                    </button>
+                    <p id="submitMessage" class="success-msg" role="status"></p>
+                    <div id="registrationReceipt" class="receipt-card" hidden></div>
+                </div>
+            </div>
+        </form>
+    </main>
+
+    <script src="registration.js"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("./sw.js")
+            .then(() => console.log("Library Service Worker registered"))
+            .catch((err) => console.log("SW error:", err));
+        });
+      }
+    </script>
+</body>
+</html>

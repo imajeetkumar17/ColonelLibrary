@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Colonel's Library &amp; Study Circle | Self-Study &amp; Reading Room</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1e40af">
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="#home" class="brand-logo">
+                <i class="fa-solid fa-book-open-reader"></i>
+                <span>Colonel's <strong>Library</strong></span>
+            </a>
+
+            <button class="menu-dots-btn" id="menuToggle" aria-label="Open Navigation Menu">
+                <i class="fa-solid fa-ellipsis-vertical"></i>
+            </button>
+
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home"><i class="fa-solid fa-house"></i> Home</a></li>
+                <li><a href="#facilities"><i class="fa-solid fa-list-check"></i> Facilities</a></li>
+                <li><a href="#plans"><i class="fa-solid fa-clock"></i> Shift Plans</a></li>
+                <li><a href="#rules"><i class="fa-solid fa-scale-balanced"></i> Rules</a></li>
+                <li><a href="#gallery"><i class="fa-solid fa-images"></i> Gallery</a></li>
+                <li><a href="#contact"><i class="fa-solid fa-headset"></i> Contact</a></li>
+                <button id="installAppBtn" style="display: none;">
+
+  <span>Install Library App</span>
+</button>
+
+                
+
+                <!-- Redirects to your upcoming registration form page -->
+                <li><a href="registration.html" class="nav-cta">Book Your Seat</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Top Hero Section -->
+    <section class="hero-section" id="home">
+        <div class="hero-container">
+            <div class="hero-text">
+                <div class="hero-tag">
+                    <i class="fa-solid fa-feather-pointed"></i> Dedicated Self-Study Space for Serious Learners
+                </div>
+                <h1>A Quiet, Disciplined Space Built for Deep Self-Study</h1>
+                <p class="hero-subtitle">
+                    Welcome to Colonel's Library &amp; Study Circle—a calm, distraction-free reading room designed for students preparing for competitive exams, university degrees, and focused independent research.
+                </p>
+                
+
+                <div class="hero-highlights">
+                    <span><i class="fa-solid fa-check-circle"></i> Distraction-Free Desks</span>
+                    <span><i class="fa-solid fa-check-circle"></i> Flexible 4 to 16 Hour Plans</span>
+                    <span><i class="fa-solid fa-check-circle"></i> Safe &amp; Quiet Atmosphere</span>
+                </div>
+
+                <div class="hero-actions">
+                    <!-- Redirects directly to registration form page -->
+                    <a href="registration.html" class="btn-primary">
+                        <i class="fa-solid fa-user-plus" style="margin-right: 8px;"></i> Online Registration / Book Seat
+                    </a>
+                    <a href="#plans" class="btn-secondary">View Shift Timings</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="study-card-preview">
+                    <img src="main_image.avif" alt="Quiet self-study desk and reading room at Colonel's Library">
+                    <div class="study-badge-card">
+                        <i class="fa-solid fa-clock"></i>
+                        <div>
+                            <strong>Open Daily: 7:00 AM – 11:00 PM</strong>
+                            <span>Calm lighting, personal space &amp; steady focus</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Study Environment Section -->
+    <section class="section-block" id="environment">
+        <div class="section-heading">
+            <span class="eyebrow">Why Self-Study Here</span>
+            <h2>An Environment Designed for Consistent Concentration</h2>
+            <p>We help students build steady daily study habits by removing everyday interruptions and maintaining a respectful reading culture.</p>
+        </div>
+
+        <div class="three-col-grid">
+            <article class="info-card">
+                <div class="card-icon"><i class="fa-solid fa-volume-xmark"></i></div>
+                <h3>Stay Focused Without Distractions</h3>
+                <p>Enables you to stay focused without home distractions such as television, household noise, or frequent visitors.</p>
+            </article>
+
+            <article class="info-card">
+                <div class="card-icon"><i class="fa-solid fa-user-check"></i></div>
+                <h3>Disciplined &amp; Studious Culture</h3>
+                <p>A calm, disciplined, and studious environment where every learner respects quiet hours and shared focus.</p>
+            </article>
+
+            <article class="info-card">
+                <div class="card-icon"><i class="fa-solid fa-hourglass-half"></i></div>
+                <h3>Continuous Long-Hour Sessions</h3>
+                <p>Facilitates continuous studies for hours with comfortable seating, clear lighting, and a steady academic pace.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Facilities Section -->
+    <section class="section-block surface-alt" id="facilities">
+        <div class="section-heading">
+            <span class="eyebrow">Student Amenities</span>
+            <h2>Facilities That Support Everyday Learning</h2>
+            <p>Practical features tailored to the comfort, safety, and scheduling needs of self-study students.</p>
+        </div>
+
+        <div class="facilities-grid">
+            <div class="facility-item">
+                <div class="facility-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                <div>
+                    <h3>Safety &amp; Security</h3>
+                    <p>Access control and continuous CCTV coverage for a secure study environment.</p>
+                </div>
+            </div>
+
+            <div class="facility-item">
+                <div class="facility-icon"><i class="fa-solid fa-wifi"></i></div>
+                <div>
+                    <h3>Wi-Fi &amp; Canteen (Planned)</h3>
+                    <p>High-speed internet support for digital study materials, with canteen facilities planned.</p>
+                </div>
+            </div>
+
+            <div class="facility-item">
+                <div class="facility-icon"><i class="fa-solid fa-road"></i></div>
+                <div>
+                    <h3>Easy Access on 4-Lane Road</h3>
+                    <p>Conveniently located on a 4-lane road for straightforward, reliable daily travel.</p>
+                </div>
+            </div>
+
+            <div class="facility-item">
+                <div class="facility-icon"><i class="fa-solid fa-calendar-days"></i></div>
+                <div>
+                    <h3>Multiple Time Plans</h3>
+                    <p>Flexible shift options from 4 hours to 16 hours structured to suit every student's routine.</p>
+                </div>
+            </div>
+
+            <div class="facility-item">
+                <div class="facility-icon"><i class="fa-solid fa-seedling"></i></div>
+                <div>
+                    <h3>Eco-Friendly Operation</h3>
+                    <p>Shared reading spaces reduce overall household electricity consumption across the community.</p>
+                </div>
+            </div>
+
+            <div class="facility-item">
+                <div class="facility-icon"><i class="fa-solid fa-book"></i></div>
+                <div>
+                    <h3>Dedicated Reading Desks</h3>
+                    <p>Organized study stations suited for books, notebooks, laptops, and exam preparation.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Study Shift & Time Plans Section -->
+    <section class="section-block" id="plans">
+        <div class="section-heading">
+            <span class="eyebrow">Flexible Study Schedules</span>
+            <h2>Library Timings &amp; Shift Plans</h2>
+            <p>Choose a morning, afternoon, evening, or full-day slot that matches your daily preparation schedule.</p>
+        </div>
+
+        <div class="plans-grid">
+            <!-- Morning Plans -->
+            <div class="plan-category-card">
+                <div class="plan-cat-header morning">
+                    <i class="fa-solid fa-sun"></i>
+                    <h3>Morning &amp; Day Shifts</h3>
+                </div>
+                <ul class="slot-list">
+                    <li>
+                        <div class="slot-time">7:00 AM – 11:00 AM</div>
+                        <span class="slot-badge">4 Hours</span>
+                    </li>
+                    <li>
+                        <div class="slot-time">7:00 AM – 3:00 PM</div>
+                        <span class="slot-badge">8 Hours</span>
+                    </li>
+                    <li>
+                        <div class="slot-time">7:00 AM – 7:00 PM</div>
+                        <span class="slot-badge">12 Hours</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Afternoon & Evening Plans -->
+            <div class="plan-category-card">
+                <div class="plan-cat-header evening">
+                    <i class="fa-solid fa-cloud-sun"></i>
+                    <h3>Afternoon &amp; Evening Shifts</h3>
+                </div>
+                <ul class="slot-list">
+                    <li>
+                        <div class="slot-time">11:00 AM – 11:00 PM</div>
+                        <span class="slot-badge">12 Hours</span>
+                    </li>
+                    <li>
+                        <div class="slot-time">3:00 PM – 11:00 PM</div>
+                        <span class="slot-badge">8 Hours</span>
+                    </li>
+                    <li>
+                        <div class="slot-time">7:00 PM – 11:00 PM</div>
+                        <span class="slot-badge">4 Hours</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Special & Full-Day Plans -->
+            <div class="plan-category-card">
+                <div class="plan-cat-header special">
+                    <i class="fa-solid fa-award"></i>
+                    <h3>Full-Day &amp; Special Plans</h3>
+                </div>
+                <ul class="slot-list">
+                    <li>
+                        <div class="slot-time">7:00 AM – 11:00 PM <small>(Full Day)</small></div>
+                        <span class="slot-badge highlight">16 Hours</span>
+                    </li>
+                    <li>
+                        <div class="slot-time">5:00 PM – 10:00 PM <small>(Student Special)</small></div>
+                        <span class="slot-badge highlight">5 Hours</span>
+                    </li>
+                    <li>
+                        <div class="slot-time">Customizable Plan</div>
+                        <span class="slot-badge custom">Flexible Hours</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="plans-cta-bar">
+            <p>Ready to reserve your preferred study slot? Complete your online registration now.</p>
+            <a href="registration.html" class="btn-primary">
+                <i class="fa-solid fa-arrow-right-to-bracket" style="margin-right: 8px;"></i> Proceed to Online Registration
+            </a>
+        </div>
+    </section>
+
+    <!-- Student Rules & Regulations Section -->
+    <section class="section-block surface-alt" id="rules">
+        <div class="section-heading">
+            <span class="eyebrow">Discipline &amp; Etiquette</span>
+            <h2>Student Rules &amp; Regulations</h2>
+            <p>Every member is expected to follow these guidelines to preserve a peaceful, respectful self-study atmosphere.</p>
+        </div>
+
+        <div class="rules-grid">
+            <div class="rule-card">
+                <div class="rule-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                <div>
+                    <h4>Keep Devices on Silent</h4>
+                    <p>Mobile phones, tablets, and all electronic devices must remain strictly on silent mode inside the library.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-icon"><i class="fa-solid fa-phone-slash"></i></div>
+                <div>
+                    <h4>No Calls or Conversations Inside</h4>
+                    <p>Talking on the phone or speaking with fellow students inside the reading hall is strictly prohibited. Maintain pin-drop silence.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-icon"><i class="fa-solid fa-utensils"></i></div>
+                <div>
+                    <h4>No Food or Snacks Inside</h4>
+                    <p>Eating meals or snacks inside the study hall is not permitted to maintain cleanliness and avoid disturbance.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-icon"><i class="fa-solid fa-chair"></i></div>
+                <div>
+                    <h4>Sit Only in Your Allotted Row &amp; Seat</h4>
+                    <p>Always occupy only your allotted row. Never sit on another student's reserved seat.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-icon"><i class="fa-solid fa-shirt"></i></div>
+                <div>
+                    <h4>Proper Dress Code</h4>
+                    <p>Wearing shorts inside the library premises is not allowed. Please dress modestly and appropriately for a study environment.</p>
+                </div>
+            </div>
+
+            <div class="rule-card">
+                <div class="rule-icon"><i class="fa-solid fa-bag-shopping"></i></div>
+                <div>
+                    <h4>Take All Belongings When Leaving</h4>
+                    <p>Do not leave books, bags, or personal belongings behind in the library at night or while leaving for the day.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Auto-Sliding Self-Study Photo Gallery (5 Photos) -->
+    <section class="section-block" id="gallery">
+        <div class="section-heading">
+            <span class="eyebrow">Reading Room Tour</span>
+            <h2>Inside Our Self-Study Space</h2>
+            <p>Browse our quiet study desks and reading areas.</p>
+        </div>
+
+        <div class="carousel-wrapper">
+            <div class="carousel-track" id="carouselTrack">
+                <div class="carousel-slide">
+                    <img src="image1.jpeg" alt="Self-study photo 1 at Colonel's Library">
+                    <div class="slide-overlay">
+                        <h3>Quiet Reading Hall &amp; Study Stations</h3>
+                        <p>Individual space for focused reading, note-making, and exam preparation.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-slide">
+                    <img src="Image2.jpeg" alt="Self-study photo 2 at Colonel's Library">
+                    <div class="slide-overlay">
+                        <h3>Focused Self-Study &amp; Reference Atmosphere</h3>
+                        <p>A peaceful setting that encourages consistency and deep concentration.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-slide">
+                    <img src="image3.jpeg" alt="Self-study photo 3 at Colonel's Library">
+                    <div class="slide-overlay">
+                        <h3>Calm, Well-Lit &amp; Disciplined Interiors</h3>
+                        <p>Thoughtfully arranged for comfortable multi-hour study sessions.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-slide">
+                    <img src="image4.jpeg" alt="Self-study photo 4 at Colonel's Library">
+                    <div class="slide-overlay">
+                        <h3>Distraction-Free Exam Preparation Zone</h3>
+                        <p>A steady environment suited for long, uninterrupted study hours.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-slide">
+                    <img src="image5.jpeg" alt="Self-study photo 5 at Colonel's Library">
+                    <div class="slide-overlay">
+                        <h3>Safe, Disciplined &amp; Eco-Friendly Campus</h3>
+                        <p>Conveniently accessible with CCTV safety and flexible shift plans.</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="carousel-btn prev" id="prevSlideBtn" aria-label="Previous Photo">
+                <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <button class="carousel-btn next" id="nextSlideBtn" aria-label="Next Photo">
+                <i class="fa-solid fa-chevron-right"></i>
+            </button>
+        </div>
+
+        <div class="carousel-indicators" id="carouselIndicators">
+            <button class="indicator active" data-slide="0" aria-label="Slide 1"></button>
+            <button class="indicator" data-slide="1" aria-label="Slide 2"></button>
+            <button class="indicator" data-slide="2" aria-label="Slide 3"></button>
+            <button class="indicator" data-slide="3" aria-label="Slide 4"></button>
+            <button class="indicator" data-slide="4" aria-label="Slide 5"></button>
+        </div>
+    </section>
+
+    <!-- Contact, Google Map & Support Section -->
+    <section class="section-block surface-alt" id="contact">
+        <div class="section-heading" id="support">
+            <span class="eyebrow">Location &amp; Student Support</span>
+            <h2>Visit Our  Library</h2>
+            <p>Find our location on Google Maps, connect on WhatsApp, or book your seat online.</p>
+        </div>
+
+        <div class="contact-box">
+            <div class="contact-details">
+                <h3> Library &amp; Head Office</h3>
+                <p class="contact-note">Conveniently located on the 4-lane road. Drop by during operating hours (7:00 AM – 11:00 PM) to inspect the reading hall.</p>
+
+                <div class="detail-row">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <div>
+                        <strong>Main Library Location</strong>
+                        <span>Colonel's Library &amp; Study Circle (Main 4-Lane Road)</span><br>
+                        <a href="https://maps.app.goo.gl/FYEhcLGa3aK8MYXS9" target="_blank" rel="noopener noreferrer" class="map-direct-link">
+                            <i class="fa-solid fa-diamond-turn-right"></i> Open Exact Location in Google Maps
+                        </a>
+                    </div>
+                </div>
+                <!-- Quick Seat Inquiry Form -->
+<div class="inquiry-card">
+    <h3><i class="fa-solid fa-paper-plane"></i> Quick Seat Inquiry</h3>
+    <form id="contactForm">
+        <div class="field">
+            <label for="inqName">Your Name *</label>
+            <input type="text" id="inqName" name="inqName" placeholder="Enter your name" required>
+        </div>
+        <div class="field">
+            <label for="inqPhone">Mobile Number *</label>
+            <input type="tel" id="inqPhone" name="inqPhone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+        </div>
+        <div class="field">
+            <label for="inqShift">Preferred Shift / Plan *</label>
+            <select id="inqShift" name="inqShift" required>
+                <option value="">Select shift</option>
+                <option value="7:00 AM - 11:00 AM (4 Hours)">7:00 AM – 11:00 AM (4 Hours)</option>
+                <option value="7:00 AM - 3:00 PM (8 Hours)">7:00 AM – 3:00 PM (8 Hours)</option>
+                <option value="7:00 AM - 7:00 PM (12 Hours)">7:00 AM – 7:00 PM (12 Hours)</option>
+                <option value="11:00 AM - 11:00 PM (12 Hours)">11:00 AM – 11:00 PM (12 Hours)</option>
+                <option value="3:00 PM - 11:00 PM (8 Hours)">3:00 PM – 11:00 PM (8 Hours)</option>
+                <option value="7:00 PM - 11:00 PM (4 Hours)">7:00 PM – 11:00 PM (4 Hours)</option>
+                <option value="5:00 PM - 10:00 PM (5 Hours)">5:00 PM – 10:00 PM (5 Hours)</option>
+                <option value="7:00 AM - 11:00 PM (16 Hours)">7:00 AM – 11:00 PM (16 Hours)</option>
+                <option value="Customizable Plan">Customizable Plan</option>
+            </select>
+        </div>
+        <div class="field">
+            <label for="inqMessage">Message / Exam Preparation</label>
+            <textarea id="inqMessage" name="inqMessage" rows="3" placeholder="Ask about seat availability, timing, or fee details..."></textarea>
+        </div>
+        <button type="submit" class="btn-submit-inq">
+            <i class="fa-brands fa-whatsapp"></i> Send Inquiry on WhatsApp
+        </button>
+        <p id="inqStatus" class="inq-status" role="status"></p>
+    </form>
+</div>
+
+
+                <div class="detail-row">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <div>
+                        <strong>WhatsApp &amp; Phone Support</strong>
+                        <a href="https://wa.me/919899182903?text=Hello%20Colonel's%20Library,%20I%20would%20like%20to%20know%20about%20seat%20availability." target="_blank" rel="noopener noreferrer" class="whatsapp-inline-link">
+                            +91 98991 82903 (Chat on WhatsApp)
+                        </a>
+                    </div>
+                </div>
+
+                <div class="detail-row">
+                    <i class="fa-solid fa-user-check"></i>
+                    <div>
+                        <strong>New Student Admission</strong>
+                        <span>Reserve your seat online through our registration portal.</span><br>
+                        <a href="registration.html" class="btn-primary" style="margin-top: 10px; padding: 10px 18px; font-size: 0.88rem;">
+                            Go to Online Registration Form
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Map Embed Box -->
+            <div class="map-container">
+                <iframe
+                    title="Colonel's Library Main Branch Location"
+                    src="https://maps.google.com/maps?q=Colonel's%20Library%20and%20Study%20Circle&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+                <a href="https://maps.app.goo.gl/FYEhcLGa3aK8MYXS9" target="_blank" rel="noopener noreferrer" class="map-caption-bar">
+                    <i class="fa-solid fa-map-location-dot"></i> Click here for Google Maps Navigation (Main Library)
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <h3>Colonel's Library &amp; Study Circle</h3>
+                <p>
+                    Dedicated to providing a quiet, disciplined, and distraction-free self-study environment where focused effort turns preparation into lasting achievement.
+                </p>
+            </div>
+
+            <div class="footer-nav">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#facilities">Facilities</a></li>
+                    <li><a href="#plans">Shift Timings &amp; Plans</a></li>
+                    <li><a href="#rules">Student Rules</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="registration.html">Online Registration</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-values">
+                <h4>Head Office &amp;  Library</h4>
+                <p>
+                    <i class="fa-solid fa-location-dot" style="color: #fef3c7; margin-right: 6px;"></i>
+                    Colonel's Library &amp; Study Circle (Head Office), Main 4-Lane Road.<br>
+                    <a href="https://maps.app.goo.gl/FYEhcLGa3aK8MYXS9" target="_blank" rel="noopener noreferrer" style="color: #fef3c7; text-decoration: underline; display: inline-block; margin-top: 6px;">
+                        View Head Office on Google Maps
+                    </a>
+                </p>
+                <p style="margin-top: 10px;">
+                    <i class="fa-solid fa-clock" style="color: #fef3c7; margin-right: 6px;"></i>
+                    Operating Hours: 7:00 AM – 11:00 PM
+                </p>
+            </div>
+        </div>
+
+        <div class="footer-copyright">
+            <p>&copy; April 2023 Colonel's Library and Study Circle. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button (Change 919876543210 to your WhatsApp number later) -->
+    <a href="https://wa.me/919899182903?text=Hello%20Colonel's%20Library,%20I%20want%20to%20inquire%20about%20study%20seat%20registration."
+       class="whatsapp-float"
+       target="_blank"
+       rel="noopener noreferrer"
+       aria-label="Chat with us on WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span>WhatsApp Us</span>
+    </a>
+
+    <script src="main.js"></script>
+
+    <script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("./sw.js")
+        .then(() => console.log("Library Service Worker registered"))
+        .catch((err) => console.log("SW error:", err));
+    });
+  }
+</script>
+
+   
+</script>
+</body>
+</html>
